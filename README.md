@@ -83,3 +83,7 @@ homePhoto: { image: "photos/team-2026.jpg", alt: "Rusty Crabs team at a competit
 ```
 
 The homepage automatically shows up to two latest build log entries and two latest outreach activities. If a photo, metric, or engineering note is not yet available, nothing is fabricated. The GitHub Pages publishing steps above remain the same.
+
+## December 2026 redesign
+
+The site now has a student-club visual identity with unique season layouts, a separate sponsorship page, a photo-led homepage and simpler resource, roster and build-log views. The BIOBUZZ robot picture comes from the team engineering portfolio. The two INTO THE DEEP photos remain in the archive. Update the optional overrides in `content.js` as before; the default homepage image is the BIOBUZZ robot.

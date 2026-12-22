@@ -24,7 +24,7 @@
     const entries=getSorted(arr);
     const kind=el.dataset.records;
     const empty=node("div","empty");
-    empty.append(node("h3","",kind==="outreach"?"Outreach stories coming soon":"BIOBUZZ build journal coming soon"),node("p","",kind==="outreach"?"Check back for our workshops, STEM events, demonstrations and community activities.":"Follow this space for approximately biweekly notes on robot design, programming, testing and competition preparation."));
+    empty.append(node("p","",kind==="outreach"?"No activity reports posted yet.":"No build log entries yet. New notes will be posted about every two weeks."));
     if(!entries.length){el.replaceChildren(empty);return;}
     function paint(items){
       el.replaceChildren();
@@ -68,7 +68,7 @@
   // Optional public photography and engineering material.
   function showPhoto(el, photo, cls){
     if(!el||!photo||!safeUrl(photo.image))return;
-    el.replaceChildren();addImage(el,photo);el.hidden=false;
+    const caption=el.querySelector("figcaption");el.replaceChildren();addImage(el,photo);if(caption)el.append(caption);el.hidden=false;
     if(cls)el.classList.add(cls);
   }
   showPhoto(document.querySelector("[data-home-photo]"),data.homePhoto,"photo-filled");
@@ -100,7 +100,7 @@
   }
   const roster=document.querySelector("[data-roster]");
   if(roster && Array.isArray(data.teamMembers)&&data.teamMembers.length){
-    roster.className="grid-three";roster.replaceChildren();
+    roster.replaceChildren();
     data.teamMembers.forEach(r=>{const card=node("article","info-card team-card");addImage(card,r);card.append(node("h3","",r.name||"Team member"),node("span","eyebrow",r.role||""));if(r.bio)card.append(node("p","",r.bio));roster.append(card);});
   }
   const sponsors=document.querySelector("[data-sponsors]");
