@@ -52,8 +52,13 @@ window.RC_CONTENT = {
     },
     */
   ],
+  // Current BIOBUZZ roster (2026–27); use approved public information only.
   teamMembers: [
-    // { name: "First name", role: "Programming", bio: "Short approved bio.", image: "photos/member.jpg" }
+    {"name":"Emma","role":"Captain & Hardware","bio":"Founding member; leads the team, contributes to hardware design and strengthens team communication."},
+    {"name":"David","role":"Software & Driver Coach","bio":"Develops FTC Java software and integrates hardware and software systems."},
+    {"name":"Edward","role":"Driver & Software","bio":"Develops robot control software, improves Java programming skills and drives during competition."},
+    {"name":"Nathan","role":"Hardware & Human Player","bio":"Contributes to robot design, assembly and match strategy."},
+    {"name":"Levana","role":"Connect & Outreach","bio":"Leads outreach and mentor connections while learning robot design, Fusion CAD and Java."}
   ],
   sponsors: [
     // { name: "Sponsor name", url: "https://example.org", description: "How they support us." }
