@@ -114,6 +114,10 @@ window.RC_CONTENT = {
         {
           "image": "photos/biobuzz/marcus-kickoff-2026-09-12-2.jpg",
           "alt": "Rusty Crabs team at the BIOBUZZ kickoff at Marcus High School, photo 2"
+        },
+        {
+          "image": "photos/biobuzz/marcus-kickoff-2026-09-12-3.jpg",
+          "alt": "FTC teams gathering for the BIOBUZZ game reveal at Marcus High School"
         }
       ]
     },
