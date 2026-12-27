@@ -50,3 +50,6 @@
 
 /* Multiple photos in a build log entry */
 .record-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));align-items:start;gap:12px;margin-top:14px;max-width:740px}.record .record-photos img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0}
+
+/* Multiple presentation videos in a build log entry */
+.record-videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;align-items:start;margin-top:14px;max-width:740px}.record-videos .record-video{margin:0;aspect-ratio:auto;max-width:100%;max-height:440px;height:auto;object-fit:contain}

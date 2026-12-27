@@ -45,6 +45,26 @@ window.RC_CONTENT = {
         }
       ]
     },
+    {
+      "date": "2026-09-05",
+      "title": "New Season Predictions",
+      "category": "Season Preparation",
+      "summary": "We hosted a prediction session for the new FTC season. Team members presented their ideas about what the game field might look like, what challenges we might face, and what the game objectives could be.",
+      "videos": [
+        {
+          "video": "videos/biobuzz/season-predictions-2026-09-05-1.mp4",
+          "videoLabel": "New season prediction presentation 1"
+        },
+        {
+          "video": "videos/biobuzz/season-predictions-2026-09-05-2.mp4",
+          "videoLabel": "New season prediction presentation 2"
+        },
+        {
+          "video": "videos/biobuzz/season-predictions-2026-09-05-3.mp4",
+          "videoLabel": "New season prediction presentation 3"
+        }
+      ]
+    },
     /*
     {
       date: "2026-12-19",

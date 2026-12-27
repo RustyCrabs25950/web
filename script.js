@@ -45,13 +45,19 @@
           r.photos.forEach(p=>addImage(photos,p));
           if(photos.childElementCount)body.append(photos);
         }
-        const videoUrl=safeUrl(r.video);
-        if(videoUrl){
+        function appendVideo(parent,clip){
+          const videoUrl=safeUrl(clip.video);if(!videoUrl)return;
           const video=node("video","record-video");
           video.src=videoUrl;video.controls=true;video.preload="metadata";video.playsInline=true;
-          video.setAttribute("aria-label",r.videoLabel||r.title||"Build log video");
+          video.setAttribute("aria-label",clip.videoLabel||r.title||"Build log video");
           const fallback=link(videoUrl,"Open video","textlink");if(fallback)video.append(fallback);
-          body.append(video);
+          parent.append(video);
+        }
+        appendVideo(body,r);
+        if(Array.isArray(r.videos)&&r.videos.length){
+          const gallery=node("div","record-videos");
+          r.videos.forEach(clip=>appendVideo(gallery,clip));
+          if(gallery.childElementCount)body.append(gallery);
         }
         const a=link(r.link,r.linkLabel||"More details →","textlink");if(a)body.append(a);
         article.append(dateCol,body);el.append(article);
