@@ -40,6 +40,14 @@
         body.append(node("p","",r.summary||""));
         if(r.next){const next=node("p","next");next.append(node("strong","","Next: "),document.createTextNode(r.next));body.append(next);}
         addImage(body,r);
+        const videoUrl=safeUrl(r.video);
+        if(videoUrl){
+          const video=node("video","record-video");
+          video.src=videoUrl;video.controls=true;video.preload="metadata";video.playsInline=true;
+          video.setAttribute("aria-label",r.videoLabel||r.title||"Build log video");
+          const fallback=link(videoUrl,"Open video","textlink");if(fallback)video.append(fallback);
+          body.append(video);
+        }
         const a=link(r.link,r.linkLabel||"More details →","textlink");if(a)body.append(a);
         article.append(dateCol,body);el.append(article);
       });

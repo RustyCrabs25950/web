@@ -21,6 +21,14 @@ window.RC_CONTENT = {
   ],
   // Add one entry about every two weeks. Newest dates are displayed first.
   updates: [
+    {
+      "date": "2026-12-25",
+      "title": "Passive Indexing System Test",
+      "category": "Mechanical",
+      "summary": "We tested our sensor-free indexing system. The passive mechanical system worked very well in the test, separating pollen and nectar into their respective paths for shooting without using sensors.",
+      "video": "videos/biobuzz/passive-index-test-2026-12-25.mp4",
+      "videoLabel": "December 25 test of the passive pollen and nectar indexing system"
+    },
     /*
     {
       date: "2026-12-19",
@@ -29,6 +37,8 @@ window.RC_CONTENT = {
       summary: "Describe what was built, tested, and learned this period.",
       next: "Describe what the team will work on next.",
       image: "photos/your-photo.jpg",
+      video: "videos/your-test-video.mp4",
+      videoLabel: "Description of the test video",
       alt: "Describe the photo",
       link: "",
       linkLabel: "More details"

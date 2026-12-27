@@ -44,3 +44,6 @@
 
 .members-section [data-roster] article:has(>img){grid-template-columns:90px .65fr .9fr 1.45fr}.members-section [data-roster] article:has(>img)>img{width:90px;height:90px;object-fit:cover}
 @media(max-width:680px){.members-section [data-roster] article:has(>img){grid-template-columns:56px 1fr}.members-section [data-roster] article:has(>img)>img{grid-row:1/3;width:56px;height:56px}.members-section [data-roster] article:has(>img)>.eyebrow{grid-column:2}.members-section [data-roster] article:has(>img)>p{grid-column:1/-1}}
+
+/* Build log test videos */
+.record-video{display:block;width:100%;max-width:720px;max-height:470px;margin-top:14px;background:#303b43;border-radius:2px;aspect-ratio:16/9;object-fit:contain}
