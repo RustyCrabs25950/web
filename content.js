@@ -46,6 +46,22 @@ window.RC_CONTENT = {
       ]
     },
     {
+      "date": "2026-09-12",
+      "title": "BIOBUZZ Season Kickoff",
+      "category": "Season Preparation",
+      "summary": "We attended the BIOBUZZ season kickoff at Marcus High School in Flower Mound to see the new game field and challenges. We were excited to meet new friends and see familiar faces from other FTC teams.",
+      "photos": [
+        {
+          "image": "photos/biobuzz/marcus-kickoff-2026-09-12-1.jpg",
+          "alt": "Rusty Crabs team at the BIOBUZZ kickoff at Marcus High School, photo 1"
+        },
+        {
+          "image": "photos/biobuzz/marcus-kickoff-2026-09-12-2.jpg",
+          "alt": "Rusty Crabs team at the BIOBUZZ kickoff at Marcus High School, photo 2"
+        }
+      ]
+    },
+    {
       "date": "2026-09-05",
       "title": "New Season Predictions",
       "category": "Season Preparation",
