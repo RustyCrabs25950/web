@@ -46,6 +46,22 @@ window.RC_CONTENT = {
       ]
     },
     {
+      "date": "2026-10-23",
+      "title": "Driver Training and Game Simulation",
+      "category": "Season Preparation",
+      "summary": "Our drivers studied the BIOBUZZ game rules and used a game simulator to practice navigating the field and explore different match strategies.",
+      "photos": [
+        {
+          "image": "photos/biobuzz/driver-training-2026-10-23-1.jpg",
+          "alt": "Rusty Crabs drive team studying the BIOBUZZ game and simulator, photo 1"
+        },
+        {
+          "image": "photos/biobuzz/driver-training-2026-10-23-2.jpg",
+          "alt": "Rusty Crabs drive team studying the BIOBUZZ game and simulator, photo 2"
+        }
+      ]
+    },
+    {
       "date": "2026-10-17",
       "title": "Building Our First BIOBUZZ Robot",
       "category": "Mechanical",
