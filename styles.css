@@ -47,3 +47,6 @@
 
 /* Build log test videos */
 .record-video{display:block;width:100%;max-width:720px;max-height:470px;margin-top:14px;background:#303b43;border-radius:2px;aspect-ratio:16/9;object-fit:contain}
+
+/* Multiple photos in a build log entry */
+.record-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));align-items:start;gap:12px;margin-top:14px;max-width:740px}.record .record-photos img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0}

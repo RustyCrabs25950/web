@@ -40,6 +40,11 @@
         body.append(node("p","",r.summary||""));
         if(r.next){const next=node("p","next");next.append(node("strong","","Next: "),document.createTextNode(r.next));body.append(next);}
         addImage(body,r);
+        if(Array.isArray(r.photos)&&r.photos.length){
+          const photos=node("div","record-photos");
+          r.photos.forEach(p=>addImage(photos,p));
+          if(photos.childElementCount)body.append(photos);
+        }
         const videoUrl=safeUrl(r.video);
         if(videoUrl){
           const video=node("video","record-video");

@@ -29,6 +29,22 @@ window.RC_CONTENT = {
       "video": "videos/biobuzz/passive-index-test-2026-12-25.mp4",
       "videoLabel": "December 25 test of the passive pollen and nectar indexing system"
     },
+    {
+      "date": "2026-11-14",
+      "title": "Co-hosting the UNT Qualifier",
+      "category": "Competition",
+      "summary": "Along with helping set up and take down the competition, Rusty Crabs won the Control Award.",
+      "photos": [
+        {
+          "image": "photos/biobuzz/unt-qualifier-2026-11-14-control-award.jpg",
+          "alt": "Control Award trophy from the 2026–2027 UNT Qualifier"
+        },
+        {
+          "image": "photos/biobuzz/unt-qualifier-2026-11-14-event.jpg",
+          "alt": "FTC teams gathered with their robots at the UNT Qualifier"
+        }
+      ]
+    },
     /*
     {
       date: "2026-12-19",
