@@ -46,6 +46,22 @@ window.RC_CONTENT = {
       ]
     },
     {
+      "date": "2026-10-24",
+      "title": "Marcus Mayhem Scrimmage",
+      "category": "Competition",
+      "summary": "We attended the Marcus Mayhem scrimmage at Marcus High School. It gave us a chance to test our BIOBUZZ robot in match conditions, practice with other FTC teams, and identify areas to improve before our first qualifier.",
+      "photos": [
+        {
+          "image": "photos/biobuzz/marcus-scrimmage-2026-10-24-1.jpg",
+          "alt": "Marcus Mayhem scrimmage at Marcus High School, photo 1"
+        },
+        {
+          "image": "photos/biobuzz/marcus-scrimmage-2026-10-24-2.jpg",
+          "alt": "Marcus Mayhem scrimmage at Marcus High School, photo 2"
+        }
+      ]
+    },
+    {
       "date": "2026-10-23",
       "title": "Driver Training and Game Simulation",
       "category": "Season Preparation",
