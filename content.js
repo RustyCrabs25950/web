@@ -46,6 +46,26 @@ window.RC_CONTENT = {
       ]
     },
     {
+      "date": "2026-10-17",
+      "title": "Building Our First BIOBUZZ Robot",
+      "category": "Mechanical",
+      "summary": "We built the first version of our BIOBUZZ robot. Our team worked together to assemble the chassis and install the mechanical components, getting our first prototype ready for testing.",
+      "photos": [
+        {
+          "image": "photos/biobuzz/first-robot-build-2026-10-17-1.jpg",
+          "alt": "Rusty Crabs members assembling the first BIOBUZZ robot, photo 1"
+        },
+        {
+          "image": "photos/biobuzz/first-robot-build-2026-10-17-2.jpg",
+          "alt": "Rusty Crabs members assembling the first BIOBUZZ robot, photo 2"
+        },
+        {
+          "image": "photos/biobuzz/first-robot-build-2026-10-17-3.jpg",
+          "alt": "Rusty Crabs members assembling the first BIOBUZZ robot, photo 3"
+        }
+      ]
+    },
+    {
       "date": "2026-09-19",
       "title": "Building the BIOBUZZ Game Field",
       "category": "Season Preparation",
