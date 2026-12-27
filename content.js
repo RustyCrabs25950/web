@@ -46,6 +46,26 @@ window.RC_CONTENT = {
       ]
     },
     {
+      "date": "2026-09-19",
+      "title": "Building the BIOBUZZ Game Field",
+      "category": "Season Preparation",
+      "summary": "We built our BIOBUZZ game field! Our team worked together to assemble the field elements so we can test our robot and practice throughout the season.",
+      "photos": [
+        {
+          "image": "photos/biobuzz/field-build-2026-09-19-1.jpg",
+          "alt": "Rusty Crabs team members assembling BIOBUZZ game field elements, photo 1"
+        },
+        {
+          "image": "photos/biobuzz/field-build-2026-09-19-2.jpg",
+          "alt": "Rusty Crabs team members assembling BIOBUZZ game field elements, photo 2"
+        },
+        {
+          "image": "photos/biobuzz/field-build-2026-09-19-3.jpg",
+          "alt": "Rusty Crabs team members assembling BIOBUZZ game field elements, photo 3"
+        }
+      ]
+    },
+    {
       "date": "2026-09-12",
       "title": "BIOBUZZ Season Kickoff",
       "category": "Season Preparation",
