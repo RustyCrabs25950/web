@@ -33,7 +33,7 @@
         const article=node("article","record"), dateCol=node("div"), time=node("time","",displayDate(r.date));
         time.dateTime=r.date;dateCol.append(time);
         const body=node("div");
-        if(r.category)body.append(node("span","pill",r.category));
+        if(kind!=="updates" && r.category)body.append(node("span","pill",r.category));
         body.append(node("h3","",r.title));
         const meta=[r.location,r.participants,r.duration].filter(Boolean);
         if(meta.length)body.append(node("p","record-meta",meta.join(" · ")));
@@ -65,7 +65,7 @@
     }
     paint(entries);
     const filter=document.querySelector('[data-filter="'+kind+'"]');
-    if(filter && !limit && entries.length>1){
+    if(kind!=="updates" && filter && !limit && entries.length>1){
       const select=filter.querySelector("select");const categories=[...new Set(entries.map(r=>r.category).filter(Boolean))].sort();
       if(categories.length>1){categories.forEach(c=>{const o=node("option","",c);o.value=c;select.append(o);});filter.hidden=false;select.addEventListener("change",()=>paint(select.value==="all"?entries:entries.filter(r=>r.category===select.value)));}
     }

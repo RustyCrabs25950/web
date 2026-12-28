@@ -24,7 +24,6 @@ window.RC_CONTENT = {
     {
       "date": "2026-12-25",
       "title": "Passive Indexing System Test",
-      "category": "Mechanical",
       "summary": "We tested our sensor-free indexing system. The passive mechanical system worked very well in the test, separating pollen and nectar into their respective paths for shooting without using sensors.",
       "video": "videos/biobuzz/passive-index-test-2026-12-25.mp4",
       "videoLabel": "December 25 test of the passive pollen and nectar indexing system"
@@ -32,7 +31,6 @@ window.RC_CONTENT = {
     {
       "date": "2026-11-21",
       "title": "FLYSET Scrimmage",
-      "category": "Competition",
       "summary": "We participated in the FLYSET scrimmage at the Plano Event Center. We tested our BIOBUZZ robot in practice matches and gained more experience competing alongside other FTC teams.",
       "photos": [
         {
@@ -48,7 +46,6 @@ window.RC_CONTENT = {
     {
       "date": "2026-11-14",
       "title": "Co-hosting the UNT Qualifier",
-      "category": "Competition",
       "summary": "Along with helping set up and take down the competition, Rusty Crabs won the Control Award.",
       "photos": [
         {
@@ -64,7 +61,6 @@ window.RC_CONTENT = {
     {
       "date": "2026-10-24",
       "title": "Marcus Mayhem Scrimmage",
-      "category": "Competition",
       "summary": "We attended the Marcus Mayhem scrimmage at Marcus High School. It gave us a chance to test our BIOBUZZ robot in match conditions, practice with other FTC teams, and identify areas to improve before our first qualifier.",
       "photos": [
         {
@@ -80,7 +76,6 @@ window.RC_CONTENT = {
     {
       "date": "2026-10-23",
       "title": "Driver Training and Game Simulation",
-      "category": "Season Preparation",
       "summary": "Our drivers studied the BIOBUZZ game rules and used a game simulator to practice navigating the field and explore different match strategies.",
       "photos": [
         {
@@ -96,7 +91,6 @@ window.RC_CONTENT = {
     {
       "date": "2026-10-17",
       "title": "Building Our First BIOBUZZ Robot",
-      "category": "Mechanical",
       "summary": "We built the first version of our BIOBUZZ robot. Our team worked together to assemble the chassis and install the mechanical components, getting our first prototype ready for testing.",
       "photos": [
         {
@@ -116,7 +110,6 @@ window.RC_CONTENT = {
     {
       "date": "2026-09-19",
       "title": "Building the BIOBUZZ Game Field",
-      "category": "Season Preparation",
       "summary": "We built our BIOBUZZ game field! Our team worked together to assemble the field elements so we can test our robot and practice throughout the season.",
       "photos": [
         {
@@ -136,7 +129,6 @@ window.RC_CONTENT = {
     {
       "date": "2026-09-12",
       "title": "BIOBUZZ Season Kickoff",
-      "category": "Season Preparation",
       "summary": "We attended the BIOBUZZ season kickoff at Marcus High School in Flower Mound to see the new game field and challenges. We were excited to meet new friends and see familiar faces from other FTC teams.",
       "photos": [
         {
@@ -156,7 +148,6 @@ window.RC_CONTENT = {
     {
       "date": "2026-09-05",
       "title": "New Season Predictions",
-      "category": "Season Preparation",
       "summary": "We hosted a prediction session for the new FTC season. Team members presented their ideas about what the game field might look like, what challenges we might face, and what the game objectives could be.",
       "videos": [
         {
@@ -177,7 +168,6 @@ window.RC_CONTENT = {
     {
       date: "2026-12-19",
       title: "Replace with your actual update title",
-      category: "Mechanical",
       summary: "Describe what was built, tested, and learned this period.",
       next: "Describe what the team will work on next.",
       image: "photos/your-photo.jpg",
