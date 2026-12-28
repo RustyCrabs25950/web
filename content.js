@@ -30,6 +30,22 @@ window.RC_CONTENT = {
       "videoLabel": "December 25 test of the passive pollen and nectar indexing system"
     },
     {
+      "date": "2026-11-21",
+      "title": "FLYSET Scrimmage",
+      "category": "Competition",
+      "summary": "We participated in the FLYSET scrimmage at the Plano Event Center. We tested our BIOBUZZ robot in practice matches and gained more experience competing alongside other FTC teams.",
+      "photos": [
+        {
+          "image": "photos/biobuzz/flyset-scrimmage-2026-11-21-1.jpg",
+          "alt": "Rusty Crabs at the FLYSET scrimmage at Plano Event Center, photo 1"
+        },
+        {
+          "image": "photos/biobuzz/flyset-scrimmage-2026-11-21-2.jpg",
+          "alt": "Rusty Crabs at the FLYSET scrimmage at Plano Event Center, photo 2"
+        }
+      ]
+    },
+    {
       "date": "2026-11-14",
       "title": "Co-hosting the UNT Qualifier",
       "category": "Competition",
